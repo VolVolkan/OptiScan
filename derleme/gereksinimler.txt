@@ -1,0 +1,12 @@
+# OptiScan derleme ve çalıştırma için gereken Python kütüphaneleri.
+# Sürümler, Linux'ta sorunsuz derlenen myenv ortamından alınmıştır (2026-12-06).
+# Linux:   myenv/bin/pip install -r derleme/gereksinimler.txt
+# Windows: windows_derle.bat bunu kendisi kurar.
+PyQt6==6.12.1
+opencv-python==5.0.0.93
+numpy==2.5.5
+pyserial==3.5
+cryptography==50.0.2
+google-genai==3.6.1
+pillow==13.0.0
+pyinstaller==6.22.3

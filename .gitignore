@@ -1,0 +1,21 @@
+# Kullanıcı verisi, API anahtarları ve loglar
+OptiScanDocs/
+logs/
+*.log
+.env
+
+# Python ve derleme
+__pycache__/
+*.pyc
+myenv/
+ortam/
+derleme_ortami/
+build/
+dist/
+cikti/
+*.spec
+
+# Derlenmiş paketler Releases bölümüne yüklenir
+*.exe
+*.AppImage
+*.deb

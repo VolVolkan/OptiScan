@@ -1,0 +1,4 @@
+*.sh text eol=lf
+*.bat text eol=crlf
+*.pdf binary
+derleme/runtime-x86_64 binary
