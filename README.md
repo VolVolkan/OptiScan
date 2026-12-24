@@ -116,3 +116,11 @@ Program, verilerini çalıştığı klasörde oluşturduğu `OptiScanDocs` klas�
 | `System/logs` | Log kayıtları |
 
 Her açılışta `system_log_YYYYMMDD_HHMMSS.txt` adıyla yeni bir log dosyası oluşur. Bağlantılar, motor hareketleri, çekilen kareler, birleştirme, analiz, e-posta durumu ve hatalar tarih ve saatle kaydedilir. Bir sorun olduğunda önce bu dosyaya bakın.
+
+## Lisans
+
+Copyright (C) 2026 Volkan TUNCER, Hüseyin Deniz UÇAR
+
+OptiScan'in kaynak kodu ve Arduino yazılımı [GNU Genel Kamu Lisansı v3.0](LICENSE) ile sunulan özgür yazılımdır. Kodu kullanabilir, değiştirebilir ve dağıtabilirsiniz; değiştirilmiş sürümleri dağıtırken kaynak kodunu da aynı lisansla paylaşmanız gerekir. Program hiçbir garanti verilmeden sunulur.
+
+Belgelerdeki ve örnek çıktıdaki üçüncü taraf kart fotoğrafları kendi lisanslarına tabidir. Kaynakları Uzman Analizi Test Raporu'nun sonunda ve örnek görselin altında belirtilmiştir.
